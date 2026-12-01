@@ -29,8 +29,8 @@
   <text x="258" y="171" font-size="10" fill="#8b949e" text-anchor="middle">18</text>
   <line x1="319" y1="155" x2="319" y2="159" stroke="#8b949e"/>
   <text x="319" y="171" font-size="10" fill="#8b949e" text-anchor="middle">23</text>
-  <rect x="35.00" y="155.00" width="11.12" height="0.00" rx="2" fill="#40c463"><title>00:00 — 0 commits</title></rect>
-  <rect x="47.12" y="155.00" width="11.12" height="0.00" rx="2" fill="#40c463"><title>01:00 — 0 commits</title></rect>
+  <rect x="35.00" y="147.14" width="11.12" height="7.86" rx="2" fill="#40c463"><title>00:00 — 1 commits</title></rect>
+  <rect x="47.12" y="131.43" width="11.12" height="23.57" rx="2" fill="#40c463"><title>01:00 — 3 commits</title></rect>
   <rect x="59.25" y="155.00" width="11.12" height="0.00" rx="2" fill="#40c463"><title>02:00 — 0 commits</title></rect>
   <rect x="71.38" y="155.00" width="11.12" height="0.00" rx="2" fill="#40c463"><title>03:00 — 0 commits</title></rect>
   <rect x="83.50" y="155.00" width="11.12" height="0.00" rx="2" fill="#40c463"><title>04:00 — 0 commits</title></rect>
