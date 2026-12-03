@@ -3,37 +3,37 @@
   <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Top Starred Repos</text>
   <circle cx="24" cy="51" r="4" fill="#3572A5"/>
   <text x="34" y="55" font-size="12" fill="#77909c">treebased-ids</text>
-  <rect x="150" y="47" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="47" width="120.00" height="10" rx="3" fill="#40c463"/>
+  <rect x="196" y="47" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="47" width="66.00" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="55" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">4 ★</text>
   <circle cx="24" cy="71" r="4" fill="#40c463"/>
-  <text x="34" y="75" font-size="12" fill="#77909c">reverseEngineeri…</text>
-  <rect x="150" y="67" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="67" width="90.00" height="10" rx="3" fill="#40c463"/>
+  <text x="34" y="75" font-size="12" fill="#77909c">reverseEngineering-Te…</text>
+  <rect x="196" y="67" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="67" width="49.50" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="75" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">3 ★</text>
   <circle cx="24" cy="91" r="4" fill="#40c463"/>
-  <text x="34" y="95" font-size="12" fill="#77909c">pandaBanker-apiH…</text>
-  <rect x="150" y="87" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="87" width="60.00" height="10" rx="3" fill="#40c463"/>
+  <text x="34" y="95" font-size="12" fill="#77909c">pandaBanker-apiHooking</text>
+  <rect x="196" y="87" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="87" width="33.00" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="95" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">2 ★</text>
   <circle cx="24" cy="111" r="4" fill="#DA5B0B"/>
-  <text x="34" y="115" font-size="12" fill="#77909c">Air-Quality-Nair…</text>
-  <rect x="150" y="107" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="107" width="60.00" height="10" rx="3" fill="#40c463"/>
+  <text x="34" y="115" font-size="12" fill="#77909c">Air-Quality-Nairobi</text>
+  <rect x="196" y="107" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="107" width="33.00" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="115" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">2 ★</text>
   <circle cx="24" cy="131" r="4" fill="#f34b7d"/>
-  <text x="34" y="135" font-size="12" fill="#77909c">trojanizationx86…</text>
-  <rect x="150" y="127" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="127" width="30.00" height="10" rx="3" fill="#40c463"/>
+  <text x="34" y="135" font-size="12" fill="#77909c">trojanizationx86-dev</text>
+  <rect x="196" y="127" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="127" width="16.50" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="135" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">1 ★</text>
   <circle cx="24" cy="151" r="4" fill="#DA5B0B"/>
-  <text x="34" y="155" font-size="12" fill="#77909c">Real-State-in-Bu…</text>
-  <rect x="150" y="147" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="147" width="30.00" height="10" rx="3" fill="#40c463"/>
+  <text x="34" y="155" font-size="12" fill="#77909c">Real-State-in-Buenos-…</text>
+  <rect x="196" y="147" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="147" width="16.50" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="155" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">1 ★</text>
   <circle cx="24" cy="171" r="4" fill="#e34c26"/>
   <text x="34" y="175" font-size="12" fill="#77909c">Housing-in-Mexico</text>
-  <rect x="150" y="167" width="120" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
-  <rect x="150" y="167" width="30.00" height="10" rx="3" fill="#40c463"/>
+  <rect x="196" y="167" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="167" width="16.50" height="10" rx="3" fill="#40c463"/>
   <text x="334" y="175" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">1 ★</text>
 </svg>

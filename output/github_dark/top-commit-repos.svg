@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#0d1117" stroke="#2e343b" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Top Repos by Commits (last year)</text>
+  <circle cx="24" cy="51" r="4" fill="#40c463"/>
+  <text x="34" y="55" font-size="12" fill="#77909c">makt96</text>
+  <rect x="196" y="47" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="47" width="66.00" height="10" rx="3" fill="#40c463"/>
+  <text x="334" y="55" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">27</text>
+  <circle cx="24" cy="71" r="4" fill="#3572A5"/>
+  <text x="34" y="75" font-size="12" fill="#77909c">btc-pipeline</text>
+  <rect x="196" y="67" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="67" width="29.33" height="10" rx="3" fill="#40c463"/>
+  <text x="334" y="75" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">12</text>
+  <circle cx="24" cy="91" r="4" fill="#40c463"/>
+  <text x="34" y="95" font-size="12" fill="#77909c">dBT-Lab</text>
+  <rect x="196" y="87" width="66" height="10" rx="3" fill="#40c463" fill-opacity="0.15"/>
+  <rect x="196" y="87" width="14.67" height="10" rx="3" fill="#40c463"/>
+  <text x="334" y="95" font-size="12" font-weight="600" fill="#40c463" text-anchor="end">6</text>
+</svg>
