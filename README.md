@@ -6,6 +6,15 @@
   No external Vercel endpoints. No rate limits. No expiration.
 -->
 
+<p align="center">
+  <img
+    src="./assets/makt-verified.webp"
+    alt="MAKT Verified Badge"
+    width="180"
+  />
+</p>
+<p align="center"> MAKT™ SCIENCE LAB </p>
+
 <h1 align="center">Hi, I'm MD 👋</h1>
 
 <p align="center">
