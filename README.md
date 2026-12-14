@@ -122,6 +122,7 @@
     width="180"
   />
 </p>
+<p align="center"> MAKT™ Science Lab </p>
 
 ---
 
