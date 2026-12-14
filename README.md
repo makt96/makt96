@@ -15,7 +15,9 @@
 </p>
 <p align="center"> MAKT™ SCIENCE LAB </p>
 
-<h1 align="center">Hi, I'm MD 👋</h1>
+---
+
+<h1 align="center">Hi, I'm MD ABDUL KADIR 👋</h1>
 
 <p align="center">
   <em>Data Engineer · Backend Engineer · System design enthusiast · Open-source contributor</em>
