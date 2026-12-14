@@ -115,6 +115,14 @@
   <img src="https://u8views.com/api/v1/github/profiles/7869344/views/day-week-month-total-count.svg" alt="Profile views">
 </p>
 
+<p align="center">
+  <img
+    src="./assets/makt-verified.webp"
+    alt="MAKT Verified Badge"
+    width="180"
+  />
+</p>
+
 ---
 
 <p align="center">
