@@ -336,14 +336,14 @@
   <rect x="183" y="174" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-10-31 — 0</title></rect>
   <rect x="192" y="120" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-01 — 0</title></rect>
   <rect x="192" y="129" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-02 — 0</title></rect>
-  <rect x="192" y="138" width="8" height="8" rx="1.5" fill="#193d2a"><title>2026-11-03 — 2</title></rect>
+  <rect x="192" y="138" width="8" height="8" rx="1.5" fill="#266a3d"><title>2026-11-03 — 2</title></rect>
   <rect x="192" y="147" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-04 — 0</title></rect>
   <rect x="192" y="156" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-05 — 0</title></rect>
   <rect x="192" y="165" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-06 — 0</title></rect>
   <rect x="192" y="174" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-07 — 0</title></rect>
   <rect x="201" y="120" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-08 — 0</title></rect>
   <rect x="201" y="129" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-09 — 0</title></rect>
-  <rect x="201" y="138" width="8" height="8" rx="1.5" fill="#193d2a"><title>2026-11-10 — 2</title></rect>
+  <rect x="201" y="138" width="8" height="8" rx="1.5" fill="#266a3d"><title>2026-11-10 — 2</title></rect>
   <rect x="201" y="147" width="8" height="8" rx="1.5" fill="#266a3d"><title>2026-11-11 — 4</title></rect>
   <rect x="201" y="156" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-12 — 0</title></rect>
   <rect x="201" y="165" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-11-13 — 0</title></rect>
@@ -384,5 +384,6 @@
   <rect x="246" y="165" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-12-18 — 0</title></rect>
   <rect x="246" y="174" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-12-19 — 0</title></rect>
   <rect x="255" y="120" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-12-20 — 0</title></rect>
-  <rect x="255" y="129" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-12-21 — 0</title></rect>
+  <rect x="255" y="129" width="8" height="8" rx="1.5" fill="#193d2a"><title>2026-12-21 — 1</title></rect>
+  <rect x="255" y="138" width="8" height="8" rx="1.5" fill="#0d1117"><title>2026-12-22 — 0</title></rect>
 </svg>
